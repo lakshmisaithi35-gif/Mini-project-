@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #333;
+}
+
+header {
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #24569a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+h2 {
+    color: #173b70;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-left: 5px solid #24569a;
+}
+
+.card h3 {
+    color: #24569a;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #24569a;
+    color: white;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.notice {
+    background: #e8f1ff;
+    padding: 20px;
+    border-left: 5px solid #24569a;
+    border-radius: 5px;
+}
+
+.notice p {
+    margin: 12px 0;
+}
+
+footer {
+    background: #173b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    th, td {
+        padding: 9px;
+    }
+}
+</style>
+</head>
+</head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Welcome to Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#academic">Academics</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#results">Results</a>
+        <a href="#announcements">Announcements</a>
+    </nav>
+
+    <main id="home">
+        <h2>Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Student Name</h3>
+                <p>saithi</p>
+            </div>
+
+            <div class="card">
+                <h3>Roll Number</h3>
+                <p>26000986</p>
+            </div>
+
+            <div class="card">
+                <h3>Department</h3>
+                <p>Computer Science</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>92%</p>
+            </div>
+        </div>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <table>
+                <tr><th>Name</th><td>saithi</td></tr>
+                <tr><th>Roll Number</th><td>26000986</td></tr>
+                <tr><th>Email</th><td>saithi@gmail.com</td></tr>
+                <tr><th>Phone</th><td>9876543210</td></tr>
+                <tr><th>Course</th><td>B.Tech</td></tr>
+                <tr><th>Year</th><td>3rd Year</td></tr>
+            </table>
+        </section>
+
+        <section id="academic">
+            <h2>Academic Information</h2>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Subject Code</th>
+                    <th>Credits</th>
+                </tr>
+                <tr><td>Java Programming</td><td>CS301</td><td>4</td></tr>
+                <tr><td>Database Management</td><td>CS302</td><td>3</td></tr>
+                <tr><td>Computer Networks</td><td>CS303</td><td>4</td></tr>
+                <tr><td>Operating Systems</td><td>CS304</td><td>3</td></tr>
+            </table>
+        </section>
+
+        <section id="attendance">
+            <h2>Attendance Details</h2>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Attendance</th>
+                </tr>
+                <tr><td>Java Programming</td><td>95%</td></tr>
+                <tr><td>Database Management</td><td>90%</td></tr>
+                <tr><td>Computer Networks</td><td>88%</td></tr>
+                <tr><td>Operating Systems</td><td>94%</td></tr>
+            </table>
+        </section>
+
+        <section id="results">
+            <h2>Examination Results</h2>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                </tr>
+                <tr><td>Java Programming</td><td>90</td><td>A+</td></tr>
+                <tr><td>Database Management</td><td>85</td><td>A</td></tr>
+                <tr><td>Computer Networks</td><td>88</td><td>A</td></tr>
+                <tr><td>Operating Systems</td><td>92</td><td>A+</td></tr>
+            </table>
+        </section>
+
+        <section id="announcements">
+            <h2>Announcements</h2>
+            <div class="notice">
+                <p>📢 Mid-term examinations start next month.</p>
+                <p>📢 Submit your assignments before the deadline.</p>
+                <p>📢 College cultural fest registration is open.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Information Portal | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
